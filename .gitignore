@@ -1,0 +1,15 @@
+# Gerado pelo build ou por ferramentas: não vai para o git
+node_modules/
+dist/
+*.log
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Segredos
+.env
+.env.*

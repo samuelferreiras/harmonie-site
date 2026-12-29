@@ -1,0 +1,16 @@
+<main id="conteudo" class="wrap grid items-center gap-10 py-10 md:py-16 lg:grid-cols-12 lg:gap-16">
+<div class="order-last lg:order-2 lg:col-span-6"><p class="eyebrow mb-5 !text-dourado">Tour interativo</p><h1 class="display text-5xl sm:text-6xl">Caminhe por aqui <em class="gold italic">antes de chegar.</em></h1>
+<p class="mt-6 max-w-md text-lg text-bege/75">Arraste o vídeo para andar pela recepção até a sala de atendimento, no seu ritmo.</p>
+<p class="mt-3 max-w-md text-sm text-bege/70">{{enderecoLinha}}. {{horarioCurto}}. <a class="link-u" href="{{mapa}}" target="_blank" rel="noopener">Traçar rota</a></p>
+<ol class="mt-8 space-y-2" id="chapters">{{capitulos}}</ol>
+<a href="{{wa:Olá, Gabriella! Vi o tour pelo espaço no site da HARMONIE e quero agendar minha avaliação gratuita.}}" target="_blank" rel="noopener" class="btn-ouro mt-8">Agendar avaliação gratuita <span class="dot"><i data-icon="arrow-up-right"></i></span></a></div>
+<div class="order-first lg:order-1 lg:col-span-6"><div id="stage" data-intro-duration="{{duracaoIntro}}" class="relative mx-auto aspect-[9/16] w-full max-w-[17rem] cursor-grab touch-pan-y select-none overflow-hidden rounded-[2.25rem] border border-white/15 bg-black shadow-[0_40px_80px_-30px_rgba(0,0,0,.8)] sm:max-w-[21rem]">
+<video id="tour" class="h-full w-full object-cover" poster="/video/tour-poster.webp" muted playsinline preload="metadata" aria-label="Apresentação de Gabriella Prestes e tour pelo espaço da HARMONIE"><source src="/video/tour.mp4" type="video/mp4"></video>
+<div id="intro-cap" class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 transition-opacity duration-500"><div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div><div class="absolute inset-x-5 bottom-20 text-left text-white"><p class="font-serif text-2xl leading-tight">Gabriella Prestes</p><p class="text-[.65rem] uppercase tracking-[.3em] text-dourado">Esteta profissional</p></div></div>
+<div id="hint" class="pointer-events-none absolute inset-x-0 bottom-5 flex justify-center transition-opacity duration-700"><span class="inline-flex items-center gap-2 rounded-full bg-black/55 px-4 py-2 text-xs text-white backdrop-blur"><i data-icon="move-horizontal"></i> Arraste para andar</span></div>
+<div class="absolute inset-x-0 top-0 h-1 bg-white/15"><div id="tour-bar" class="h-full w-full origin-left scale-x-0 bg-dourado"></div></div></div>
+<div class="mx-auto mt-5 flex max-w-[21rem] items-center gap-3"><button id="tour-play" type="button" class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/90 text-grafite" aria-label="Reproduzir vídeo"><i data-icon="play"></i></button>
+<input id="tour-range" type="range" min="0" max="1000" value="0" class="h-10 w-full cursor-pointer accent-[#B59A62]" aria-label="Posição no tour">
+<button id="tour-sound" type="button" class="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/25 text-bege" aria-pressed="false" aria-label="Ativar trilha sonora"><i data-icon="volume-x"></i></button></div>
+<audio id="trilha" src="/video/trilha.m4a" loop preload="none"></audio></div>
+</main>

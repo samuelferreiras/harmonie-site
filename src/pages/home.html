@@ -1,0 +1,295 @@
+<body class="overflow-x-hidden">
+<a href="#conteudo" class="pular">Ir para o conteúdo</a>
+
+<!-- ============ HEADER ============ -->
+<header id="header" class="fixed inset-x-0 top-0 z-50 transition-transform duration-500">
+  <div class="wrap pt-3 sm:pt-4">
+    <div id="headbar" class="flex h-16 items-center justify-between rounded-full border border-transparent px-3 pl-4 transition-[background-color,border-color,box-shadow] duration-500 sm:px-4 sm:pl-5">
+      <a href="#inicio" class="flex items-center gap-3">
+        <img src="/img/logo-mark.svg" alt="" width="40" height="40" class="h-10 w-10">
+        <span class="leading-none"><span class="block font-serif text-[1.35rem] tracking-[.22em]">HARMONIE</span><span class="mt-1 block text-[.55rem] font-medium uppercase tracking-[.5em] text-douradoTexto">Estética</span></span>
+      </a>
+      <nav class="hidden items-center gap-8 text-[.9rem] lg:flex" aria-label="Principal">
+        <a href="#tratamentos" class="link-u inline-block py-3 decoration-transparent">Tratamentos</a>
+        <a href="#resultados" class="link-u inline-block py-3 decoration-transparent">Resultados</a>
+        <a href="#sobre" class="link-u inline-block py-3 decoration-transparent">Sobre</a>
+        <a href="/blog/" class="link-u inline-block py-3 decoration-transparent">Blog</a>
+        <a href="#duvidas" class="link-u inline-block py-3 decoration-transparent">Dúvidas</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="{{wa:Olá, Gabriella! Vim pelo site da HARMONIE e quero agendar minha avaliação gratuita.}}" target="_blank" rel="noopener" class="btn-primary hidden !py-1.5 !pl-5 md:inline-flex">Avaliação gratuita <span class="dot !h-8 !w-8"><i data-icon="arrow-up-right" class="text-sm"></i></span></a>
+        <button id="menu-btn" class="grid h-11 w-11 place-items-center rounded-full border border-grafite/10 bg-white/60 lg:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i data-icon="menu" class="text-xl"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile (tela cheia) -->
+<div id="menu" inert role="dialog" aria-modal="true" aria-label="Menu" class="pointer-events-none fixed inset-0 overflow-y-auto z-[60] flex flex-col bg-tinta text-offwhite opacity-0 transition-opacity duration-500">
+  <div class="wrap flex h-[5.5rem] items-center justify-between pt-3">
+    <span class="font-serif text-xl tracking-[.22em]">HARMONIE</span>
+    <button id="menu-close" class="grid h-11 w-11 place-items-center rounded-full border border-white/15" aria-label="Fechar menu"><i data-icon="x" class="text-xl"></i></button>
+  </div>
+  <nav class="wrap mt-8 flex flex-1 flex-col gap-2 font-serif text-[2.6rem] leading-tight" aria-label="Menu">
+    <a href="#tratamentos">Tratamentos</a><a href="#resultados">Resultados</a><a href="#sobre">Sobre</a><a href="#espaco">Espaço</a><a href="#certificacoes">Certificações</a><a href="/tour/">Tour pelo espaço</a><a href="/blog/">Blog</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
+  </nav>
+  <div class="wrap pb-10 text-sm text-bege/70"><p>{{telefone}} · {{horarioCurto}}</p></div>
+</div>
+
+<main id="conteudo">
+
+<!-- ============ HERO ============ -->
+<section id="inicio" class="relative overflow-hidden bg-gradient-to-b from-offwhite via-offwhite to-bege/70 pt-20 sm:pt-24 lg:min-h-[min(calc(100svh-5rem),52rem)] lg:pt-0">
+  <div aria-hidden="true" class="pointer-events-none absolute -right-40 top-10 h-[46rem] w-[46rem] rounded-full bg-[radial-gradient(circle,rgba(199,178,153,.45),transparent_65%)]"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute bottom-0 left-1/2 hidden -translate-x-1/2 select-none whitespace-nowrap font-serif text-[18vw] leading-none text-grafite/[.035] md:block">harmonie</div>
+
+  <div class="wrap relative grid items-center gap-6 lg:min-h-[min(calc(100svh-5rem),52rem)] lg:max-w-[88rem] lg:grid-cols-12 lg:gap-8">
+    <!-- Texto -->
+    <div class="order-2 pb-14 md:mx-auto md:max-w-2xl md:text-center lg:order-1 lg:col-span-6 lg:mx-0 lg:max-w-none lg:pb-0 lg:pt-16 lg:text-left xl:translate-x-12 2xl:translate-x-16">
+      <h1 class="hero-in display text-[2.75rem] xs:text-5xl sm:text-6xl lg:text-6xl xl:text-[5.4rem] 2xl:text-[6rem]">Pele bem cuidada, <em class="gold block pr-2 italic">sem cara de procedimento.</em></h1>
+      <p class="hero-in mt-6 max-w-xl md:mx-auto lg:mx-0 text-[1.05rem] leading-relaxed text-grafite/75 sm:text-lg">Na HARMONIE, tudo começa por uma avaliação gratuita. O plano sai dela, com produtos selecionados para o seu tipo de pele e sem sessão a mais.</p>
+      <div class="hero-in mt-9 flex flex-wrap items-center gap-x-6 gap-y-4 md:justify-center lg:justify-start">
+        <a href="{{wa:Olá, Gabriella! Vim pelo site da HARMONIE e quero agendar minha avaliação gratuita. Minha queixa principal é: }}" target="_blank" rel="noopener" class="btn-primary">Agendar avaliação gratuita <span class="dot"><i data-icon="arrow-right"></i></span></a>
+        <a href="#tratamentos" class="link-u -my-3 inline-block py-3 text-sm">Ver tratamentos</a>
+      </div>
+    </div>
+
+    <!-- Foto recortada sobre arco -->
+    <div class="foto-hero relative order-1 mx-auto w-full max-w-[19rem] xs:max-w-[20.5rem] sm:max-w-[22.5rem] md:max-w-[24.5rem] lg:order-2 lg:col-span-6 lg:max-w-[37rem] lg:justify-self-end lg:self-end xl:-translate-x-4 2xl:translate-x-0 2xl:max-w-[39rem]">
+      <div class="relative mx-auto aspect-[9/10] w-[90%] lg:w-full">
+        <div aria-hidden="true" class="absolute inset-x-0 bottom-0 top-[14%] rounded-t-full bg-gradient-to-b from-champagne/70 via-bege to-bege"></div>
+        <svg aria-hidden="true" class="girar absolute left-1/2 top-[6%] w-[112%] -translate-x-1/2 text-dourado/50" viewBox="0 0 200 200" fill="none"><circle cx="100" cy="100" r="98" stroke="currentColor" stroke-width=".4" stroke-dasharray="1 5"/></svg>
+        <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-3 border-t border-champagne/80 bg-gradient-to-b from-bege to-[#d9c8b1] shadow-[0_-6px_12px_rgba(46,42,37,.10)] lg:hidden"></div>
+        <div class="absolute inset-0 overflow-hidden">
+          {{fotoHero}}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONFIANÇA ============ -->
+<section aria-label="Nossos compromissos" class="border-y border-champagne/40 bg-offwhite">
+  <ul class="wrap grid grid-cols-2 gap-x-6 gap-y-6 py-8 text-sm md:grid-cols-4 md:py-10">
+    <li class="flex items-start gap-3"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-bege text-douradoDark"><i data-icon="clipboard-check"></i></span><span><b class="block font-medium">Avaliação antes de tudo</b><span class="text-grafite/75">Gratuita e sem compromisso</span></span></li>
+    <li class="flex items-start gap-3"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-bege text-douradoDark"><i data-icon="package-check"></i></span><span><b class="block font-medium">Material descartável</b><span class="text-grafite/75">Aberto na sua frente</span></span></li>
+    <li class="flex items-start gap-3"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-bege text-douradoDark"><i data-icon="shield-check"></i></span><span><b class="block font-medium">Produtos regularizados</b><span class="text-grafite/75">Dentro das normas da Anvisa</span></span></li>
+    <li class="flex items-start gap-3"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-bege text-douradoDark"><i data-icon="file-signature"></i></span><span><b class="block font-medium">Tudo explicado e assinado</b><span class="text-grafite/75">Anamnese e termo de consentimento</span></span></li>
+  </ul>
+</section>
+
+<!-- ============ TRATAMENTOS ============ -->
+<section id="tratamentos" class="bg-bege/50 py-24 md:py-32">
+  <div class="wrap grid gap-12 lg:grid-cols-12">
+    <div class="reveal lg:col-span-5">
+      <div class="lg:sticky lg:top-28">
+        <p class="eyebrow mb-5">Tratamentos</p>
+        <h2 class="display text-4xl sm:text-5xl lg:text-6xl">Comece pela queixa. <em class="gold italic">O procedimento vem depois.</em></h2>
+        <p class="mt-6 max-w-md text-grafite/75">Todo tratamento é indicado na avaliação gratuita, com protocolo personalizado e sessões no tempo certo, sem excesso.</p>
+        <a href="#contato" class="btn-primary mt-8">Montar meu plano <span class="dot"><i data-icon="arrow-right"></i></span></a>
+      </div>
+    </div>
+    <div class="reveal lg:col-span-7">
+      <div id="trat-filter" class="mb-6 flex flex-wrap gap-2" role="group" aria-label="Filtrar por área">{{filtros}}</div>
+      <ul id="trat-list" class="grid gap-4 sm:grid-cols-2">{{tratamentos}}</ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTADOS ============ -->
+<section id="resultados" class="sheet bg-offwhite py-24 md:py-32">
+  <div class="wrap">
+<div class="reveal mb-10 max-w-2xl"><p class="eyebrow mb-5">Casos reais</p><h2 class="display text-4xl sm:text-5xl lg:text-6xl">Resultados <em class="gold italic">dos nossos clientes.</em></h2></div>
+    <div class="relative">
+      <div id="cases" class="select-none no-scrollbar relative -mx-5 flex scroll-px-5 gap-5 overflow-x-auto scroll-smooth px-5 pb-6 pt-2 md:mx-0 md:scroll-px-0 md:px-0" tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Casos reais">
+      {{casos}}
+      </div>
+      <div class="mt-2 flex items-center gap-4"><div class="h-[2px] flex-1 overflow-hidden rounded-full bg-grafite/10"><div id="cases-bar" class="h-full w-1/4 rounded-full bg-dourado"></div></div>
+</div>
+    </div>
+    <p class="mt-4 flex items-start gap-2 text-xs text-grafite/75"><i data-icon="info" class="mt-px"></i>Resultados variam de pessoa para pessoa. Imagens publicadas com autorização.</p>
+
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS ============ -->
+<section id="depoimentos" class="sheet bg-bege/50 py-24 md:py-32">
+  <div class="wrap">
+    <div class="reveal mb-10"><p class="eyebrow mb-4">Depoimentos</p><h2 class="display text-4xl sm:text-5xl lg:text-6xl">Quem passou por aqui <em class="gold italic">conta.</em></h2></div>
+    <div class="reveal" data-depo>
+      <div id="depo" tabindex="0" aria-label="Depoimentos de clientes" class="no-scrollbar relative -mx-5 flex scroll-px-5 gap-5 overflow-x-auto overscroll-x-contain scroll-smooth px-5 pb-6 pt-1 select-none md:mx-0 md:scroll-px-0 md:px-0">{{depoimentos}}</div>
+      <div id="depo-dots" class="bolinhas mt-1 flex items-center justify-center"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section id="sobre" class="sheet relative overflow-hidden bg-offwhite py-24 md:py-32">
+  <div class="wrap grid items-center gap-14 md:grid-cols-2 lg:gap-20">
+    <div class="reveal relative mx-auto w-full max-w-md md:max-w-none">
+      <div aria-hidden="true" class="arco absolute -inset-4 border border-dourado/35"></div>
+      <div class="relative arco aspect-[4/5] overflow-hidden shadow-[0_50px_90px_-50px_rgba(46,42,37,.5)]">
+        {{fotoSobre}}
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow mb-5">Quem vai cuidar de você</p>
+      <h2 class="display text-4xl sm:text-5xl lg:text-6xl">Abri a HARMONIE para <em class="gold italic">cuidar sem pressa.</em></h2>
+      <div class="mt-8 space-y-5 text-lg leading-relaxed text-grafite/75">
+        <p><b class="font-medium text-grafite">Gabriella Prestes, fundadora da Harmonie.</b> Acredito que cuidar da pele não precisa ser corrido nem exagerado.</p>
+        <p>Aqui o atendimento é só meu e seu. Eu escuto a sua queixa, analiso com calma e explico o que faz sentido, e também o que não faz. Se um procedimento não for indicado, você ouve isso de mim na hora.</p>
+        <p>Meu objetivo é que você saia daqui <em class="font-serif text-[1.4rem] italic text-grafite">apaixonado(a) por você mesmo(a).</em></p>
+      </div>
+      <a href="{{wa:Olá, Gabriella! Vim pelo site da HARMONIE e quero conversar com você sobre a minha pele.}}" target="_blank" rel="noopener" class="btn-primary mt-9">Falar comigo <span class="dot"><i data-icon="arrow-right"></i></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPAÇO ============ -->
+<section id="espaco" class="sheet bg-bege/50 py-24 md:py-32">
+  <div class="wrap grid items-center gap-12 lg:grid-cols-12">
+    <div class="reveal lg:col-span-4">
+      <p class="eyebrow mb-5">Nosso espaço</p>
+      <h2 class="display text-4xl sm:text-5xl lg:text-6xl">Aqui você não é <em class="gold italic">mais uma na agenda.</em></h2>
+      <p class="mt-6 text-lg leading-relaxed text-grafite/75">Chegue, respire e tome um café antes de começar. O horário é seu: uma cliente por vez, sem fila e sem pressa.</p>
+      <ul class="mt-8 space-y-3 text-grafite/80">
+        <li class="flex items-center gap-3"><i data-icon="coffee" class="text-douradoDark"></i>Cantinho do café na recepção</li>
+        <li class="flex items-center gap-3"><i data-icon="heart-handshake" class="text-douradoDark"></i>Só você e a Gabriella durante o atendimento</li>
+        <li class="flex items-center gap-3"><i data-icon="shield-check" class="text-douradoDark"></i>Materiais higienizados a cada atendimento</li>
+      </ul>
+      <a href="/tour/" class="btn-primary mt-8">Fazer o tour pelo espaço <span class="dot"><i data-icon="play"></i></span></a>
+    </div>
+    <div class="grid grid-cols-2 gap-4 lg:col-span-8 lg:gap-6">
+      <figure class="reveal">{{fotoSala}}<figcaption class="mt-3 pl-2 text-sm text-grafite/75">Sala de atendimento</figcaption></figure>
+      <figure class="reveal mt-12">{{fotoCafe}}<figcaption class="mt-3 pl-2 text-sm text-grafite/75">Cantinho do café</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICAÇÕES ============ -->
+<section id="certificacoes" class="sheet relative overflow-hidden bg-tinta py-24 text-offwhite md:py-32">
+  <div aria-hidden="true" class="absolute -top-40 left-1/2 h-[30rem] w-[60rem] -translate-x-1/2 rounded-full bg-dourado/15 blur-3xl"></div>
+  <div class="wrap relative">
+    <div class="reveal mb-14 grid gap-6 md:grid-cols-2 md:items-end">
+      <div><p class="eyebrow mb-5 !text-dourado">Certificações</p><h2 class="display text-4xl sm:text-5xl lg:text-6xl">Quem cuida de você <em class="gold italic">segue estudando.</em></h2></div>
+      <p class="text-bege/70 md:pl-10">Cada técnica que a HARMONIE oferece vem acompanhada de estudo. Os certificados podem ser consultados na clínica.</p>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{{certificacoes}}</div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section id="como" class="sheet bg-offwhite py-24 md:py-32">
+  <div class="wrap">
+    <div class="reveal mb-16 max-w-2xl"><p class="eyebrow mb-5">Como funciona</p><h2 class="display text-4xl sm:text-5xl lg:text-6xl">Do WhatsApp <em class="gold italic">ao acompanhamento.</em></h2></div>
+    <div class="relative">
+      <div aria-hidden="true" class="absolute left-0 right-0 top-[1.1rem] hidden h-px bg-grafite/10 md:block"><div id="steps-line" class="h-full w-full origin-left bg-dourado"></div></div>
+      <ol class="grid gap-10 md:grid-cols-4 md:gap-8">
+        <li class="reveal relative"><span class="relative z-10 grid h-9 w-9 place-items-center rounded-full bg-grafite text-xs text-offwhite">01</span><h3 class="mt-6 font-serif text-2xl">Conversa no WhatsApp</h3><p class="mt-2 text-grafite/75">Você conta a sua queixa e escolhe o melhor horário.</p></li>
+        <li class="reveal relative"><span class="relative z-10 grid h-9 w-9 place-items-center rounded-full bg-grafite text-xs text-offwhite">02</span><h3 class="mt-6 font-serif text-2xl">Avaliação gratuita</h3><p class="mt-2 text-grafite/75">Gabriella analisa a pele, o couro cabeludo ou o corpo e escuta o que incomoda.</p></li>
+        <li class="reveal relative"><span class="relative z-10 grid h-9 w-9 place-items-center rounded-full bg-grafite text-xs text-offwhite">03</span><h3 class="mt-6 font-serif text-2xl">Plano individual</h3><p class="mt-2 text-grafite/75">Você recebe a indicação, a estimativa de sessões e o investimento antes de decidir.</p></li>
+        <li class="reveal relative"><span class="relative z-10 grid h-9 w-9 place-items-center rounded-full bg-dourado text-xs text-tinta">04</span><h3 class="mt-6 font-serif text-2xl">Atendimento e acompanhamento</h3><p class="mt-2 text-grafite/75">Cada sessão segue o plano, com orientações para casa e retorno combinado.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="duvidas" class="sheet bg-bege/50 py-24 md:py-32">
+  <div class="wrap grid gap-12 lg:grid-cols-12">
+    <div class="reveal lg:col-span-4">
+      <p class="eyebrow mb-5">Dúvidas frequentes</p>
+      <h2 class="display text-4xl sm:text-5xl">O que perguntam <em class="gold italic">antes de agendar.</em></h2>
+      <a href="{{wa:Olá, Gabriella! Tenho uma dúvida: }}" target="_blank" rel="noopener" class="btn-ghost mt-8">Perguntar no WhatsApp <i data-icon="message-circle"></i></a>
+    </div>
+    <div class="reveal space-y-3 lg:col-span-8">
+      {{duvidas}}
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section id="contato" class="sheet bg-offwhite py-24 md:py-32">
+  <div class="wrap">
+    <div class="reveal relative overflow-hidden rounded-[2rem] bg-grafite text-offwhite">
+      <div aria-hidden="true" class="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-dourado/25 blur-3xl"></div>
+      <div class="relative grid gap-12 p-7 sm:p-10 lg:grid-cols-2 lg:p-14">
+        <div>
+          <p class="eyebrow mb-5 !text-dourado">Agendamento</p>
+          <h2 class="display text-4xl sm:text-5xl lg:text-6xl">Antes de qualquer procedimento, <em class="gold italic">uma boa conversa.</em></h2>
+          <p class="mt-6 max-w-md text-lg text-bege/75">A avaliação é gratuita. Conte a sua queixa pelo WhatsApp, venha para a avaliação e decida com calma.</p>
+          <ul class="mt-10 space-y-5 text-bege/85">
+            <li class="flex gap-4"><i data-icon="map-pin" class="mt-1 text-dourado"></i><span>{{endereco}}<br><a class="link-u inline-flex min-h-11 items-center gap-1 text-dourado" target="_blank" rel="noopener" href="{{mapa}}">Traçar rota <i data-icon="arrow-up-right"></i></a></span></li>
+          </ul>
+          <div class="mt-8 rounded-[1.75rem] border border-white/10 p-6">
+            <div class="mb-3 flex items-center justify-between"><span class="flex items-center gap-2 text-sm"><i data-icon="clock" class="text-dourado"></i>Horários</span><span id="open-badge" class="invisible inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs">Horário</span></div>
+            <table class="w-full text-sm text-bege/80"><tbody>
+              {{horarios}}
+            </tbody></table>
+          </div>
+        </div>
+
+        <form id="contact-form" data-whatsapp="{{whatsapp}}" class="min-w-0 self-start rounded-[2rem] bg-offwhite p-6 text-grafite sm:p-9" novalidate>
+          <h3 class="font-serif text-3xl">Agende sua avaliação gratuita</h3>
+          <p class="mt-1 text-sm text-grafite/75">Abrimos o WhatsApp com a sua mensagem pronta.</p>
+          <div class="mt-6 space-y-4">
+            <div><label for="nome" class="mb-1.5 block text-sm">Seu nome</label><input id="nome" name="nome" required autocomplete="given-name" aria-describedby="form-error" class="aria-[invalid=true]:border-red-700 w-full rounded-full border border-champagne/60 bg-white px-4 py-3 outline-none transition focus:border-douradoDark"></div>
+            <fieldset><legend class="mb-2 text-sm">Qual a sua queixa principal?</legend>
+              <div class="flex flex-wrap gap-2" id="queixas">
+                {{queixas}}
+              </div>
+            </fieldset>
+            <label class="flex gap-3 text-xs leading-relaxed text-grafite/75"><input type="checkbox" id="lgpd" required aria-describedby="form-error" class="mt-0.5 h-4 w-4 shrink-0 accent-douradoDark"><span>Concordo em enviar estas informações pelo WhatsApp para agendamento, conforme a <a class="link-u text-douradoTexto" href="/privacidade/">Política de Privacidade</a>. Evite enviar dados de saúde por mensagem.</span></label>
+            <p id="form-error" class="hidden text-sm text-red-700" role="alert"></p>
+            <button type="submit" class="btn-primary w-full justify-between max-sm:pl-5 max-sm:text-[.72rem] max-sm:tracking-[.08em]"><span class="whitespace-nowrap">Enviar pelo WhatsApp</span> <span class="dot"><i data-icon="arrow-right"></i></span></button>
+            <a id="wa-fallback" class="hidden break-all text-sm text-douradoTexto underline" target="_blank" rel="noopener" href="#">Se o WhatsApp não abriu, toque aqui.</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="sheet bg-tinta text-bege/75">
+  <div class="wrap py-12 md:py-16">
+    <div class="flex flex-col items-center justify-between gap-8 md:flex-row">
+      <div class="flex items-center gap-4 text-center md:text-left"><img src="/img/logo-mark-claro.svg" alt="" width="44" height="44" class="h-11 w-11"><span><span class="block font-serif text-2xl leading-none tracking-[.22em] text-offwhite">HARMONIE</span><span class="eyebrow !tracking-[.5em] !text-bege/70">Estética</span></span></div>
+      <div class="flex flex-col items-center gap-4 md:flex-row">
+        <nav aria-label="Páginas do site">
+          <ul class="flex flex-wrap justify-center gap-3">
+            <li><a href="/garantias/" class="chip-rodape">Garantias e cuidados</a></li>
+            <li><a href="/blog/" class="chip-rodape">Blog</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Contato e redes sociais">
+          <ul class="flex items-center gap-3">
+            <li><a href="{{wa:Olá, Gabriella! Vim pelo site da HARMONIE.}}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" class="rede"><i data-icon="message-circle"></i></a></li>
+            <li><a href="{{instagram}}" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" class="rede"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+            <li><a href="{{mapa}}" target="_blank" rel="noopener" aria-label="Google Maps" title="Google Maps" class="rede"><i data-icon="map-pin"></i></a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <nav aria-label="Navegação do rodapé" class="mt-10 border-t border-bege/15 pt-8">
+      <ul class="flex flex-wrap justify-center gap-3">
+        <li><a class="chip-rodape" href="#sobre">Sobre nós</a></li>
+        <li><a class="chip-rodape" href="/privacidade/">Política de privacidade</a></li>
+        <li><a class="chip-rodape" href="/lgpd/">LGPD</a></li>
+        <li><a class="chip-rodape" href="/termos/">Termos de uso</a></li>
+        </ul>
+    </nav>
+    <div class="mt-8 flex flex-col items-center justify-between gap-3 border-t border-bege/15 pt-6 text-center text-xs text-bege/70 md:flex-row md:items-center md:text-left">
+      <p>CNPJ {{cnpj}}</p>
+      <p>© <span data-year>{{ano}}</span> HARMONIE | Estética. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante (tablet/desktop) -->
+<a href="{{wa:Olá, Gabriella! Vim pelo site da HARMONIE e quero agendar minha avaliação gratuita.}}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 z-40 hidden h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-110 md:grid"><i data-icon="message-circle" class="text-2xl"></i></a>
+
+<script src="{{mainJs}}" data-lenis="{{lenisJs}}" defer></script>
+</body>
+</html>

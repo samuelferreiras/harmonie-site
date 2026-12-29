@@ -1,0 +1,10 @@
+{
+  "name": "harmonie-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node scripts/preview.mjs"
+  }
+}
