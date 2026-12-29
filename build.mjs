@@ -178,7 +178,7 @@ writeFileSync(`${OUT}/_headers`, CABECALHOS);
 // Mesma lista para a Vercel (ela lê vercel.json na raiz, não _headers).
 const porRota = CABECALHOS.trim().split(/\n(?=\/)/).map(b => {
   const [fonte, ...linhas] = b.split('\n');
-  return { source: fonte.trim(), headers: linhas.map(l => { const k = l.indexOf(':'); return { key: l.slice(0, k).trim(), value: l.slice(k + 1).trim() }; }) };
+  return { source: fonte.trim().replace(/\*$/, '(.*)'), headers: linhas.map(l => { const k = l.indexOf(':'); return { key: l.slice(0, k).trim(), value: l.slice(k + 1).trim() }; }) };
 });
 writeFileSync('vercel.json', JSON.stringify({ buildCommand: 'npm run build', outputDirectory: 'dist', trailingSlash: true, headers: porRota }, null, 2) + '\n');
 
